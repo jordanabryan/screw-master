@@ -18,5 +18,7 @@
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
+        <!-- Android 12 and later show the launcher icon on a plain colour instead. -->
+        <item name="windowSplashScreenBackground">#4A2A18</item>
     </style>
 </resources>
