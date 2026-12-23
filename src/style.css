@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import '@fontsource/titan-one';
+@import '@fontsource-variable/rubik';
+
+@theme {
+  --font-display: 'Titan One', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --font-body: 'Rubik Variable', system-ui, sans-serif;
+  --color-night: #2a1a12;
+  --color-ink: #3a2114;
+  --color-panel: #fff8ec;
+  --color-panel-edge: #dcbf97;
+  --color-sun: #ffb81c;
+  --color-coral: #e0402f;
+  --color-leaf: #35b553;
+  --color-sky: #2f86d8;
+  --color-dim: #7d6048;
+}
+
+@layer base {
+  html, body, #app { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--color-night); }
+  body {
+    font-family: var(--font-body); font-weight: 500; line-height: 1.3; color: var(--color-ink);
+    user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+  }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  .font-display { font-weight: 400; }
+  :focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #2f86d8; }
+}
+
+@layer components {
+  .screen { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; }
+  /* Capacitor supplies the custom properties on Android WebViews that report env() as zero. */
+  .safe-top { padding-top: max(12px, env(safe-area-inset-top), var(--safe-area-inset-top, 0px)); }
+  .safe-bottom { padding-bottom: max(14px, env(safe-area-inset-bottom), var(--safe-area-inset-bottom, 0px)); }
+  .scroll { overflow-y: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .scroll::-webkit-scrollbar { display: none; }
+  .card { background: var(--color-panel); border-radius: 22px; box-shadow: 0 5px 0 var(--color-panel-edge), 0 12px 22px rgb(40 18 5 / .3); }
+  .backdrop { background: repeating-linear-gradient(90deg, rgb(0 0 0 / .16) 0 2px, rgb(255 255 255 / .05) 2px 4px, transparent 4px 92px), linear-gradient(#7a4a2a, #4a2a18 70%); }
+  .chip { display: inline-flex; align-items: center; gap: .3rem; height: 2.25rem; padding: 0 .75rem; border-radius: 999px; background: rgb(44 24 13 / .86); color: #fff; font-family: var(--font-display); font-weight: 400; font-variant-numeric: tabular-nums; }
+}
+
+.screen-enter-active, .screen-leave-active { transition: opacity .2s ease, transform .22s ease; }
+.screen-enter-from { opacity: 0; transform: scale(1.03); }
+.screen-leave-to { opacity: 0; transform: scale(.985); }
+.pop-enter-active { animation: pop .34s cubic-bezier(.3, 1.5, .5, 1); }
+.pop-leave-active { transition: opacity .15s; }
+.pop-leave-to { opacity: 0; }
+
+@keyframes pop { from { opacity: 0; transform: scale(.75) } }
+@keyframes breathe { 50% { transform: scale(1.035) } }
+@keyframes star-in { 0% { opacity: 0; transform: scale(2.6) rotate(-40deg) } 70% { transform: scale(.88) } }
+
+.calm *, .calm *::before, .calm *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+/* Endless scenery should simply stand still rather than jump to its end state. */
+.calm .scenery { animation: none !important; }

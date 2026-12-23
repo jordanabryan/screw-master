@@ -1,0 +1,25 @@
+/** Original 24×24 icon set, drawn as solid shapes in the current text colour. */
+export const ICONS = {
+  pause: '<rect x="5" y="4" width="5" height="16" rx="2"/><rect x="14" y="4" width="5" height="16" rx="2"/>',
+  play: '<path d="M7 4.6c0-1.3 1.4-2.1 2.5-1.4l11 7.4c1 .7 1 2.1 0 2.8l-11 7.4c-1.1.7-2.5-.1-2.5-1.4z"/>',
+  back: '<path d="M14.5 4.5 7 12l7.5 7.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+  next: '<path d="M9.5 4.5 17 12l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
+  replay: '<path d="M19 12a7 7 0 1 1-2.2-5.1" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M20.5 2.5v7h-7z"/>',
+  hint: '<path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/><rect x="8.5" y="18.5" width="7" height="3.5" rx="1.7"/>',
+  undo: '<path d="M8 9h7a5 5 0 0 1 0 10H9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M10 2.8v12.4L2.5 9z"/>',
+  gear: '<path fill-rule="evenodd" d="M10 2h4l.6 2.7 1.9.8 2.4-1.5 2.8 2.8-1.5 2.4.8 1.9L23.5 12v0l-.1 2-2.6.6-.8 1.9 1.5 2.4-2.8 2.8-2.4-1.5-1.9.8L14 23h-4l-.6-2-1.9-.8-2.4 1.5-2.8-2.8 1.5-2.4-.8-1.9L.5 14v-4l2.5-.6.8-1.9L2.3 5.1l2.8-2.8 2.4 1.5 1.9-.8zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>',
+  map: '<path d="M2 6l6.5-3v15L2 21zM9.5 3l5 3v15l-5-3zM15.5 6 22 3v15l-6.5 3z"/>',
+  shop: '<path d="M4 3h16l2 6a3 3 0 0 1-2 2.8V21H4v-9.2A3 3 0 0 1 2 9zm4 10v5h5v-5z" fill-rule="evenodd"/>',
+  calendar: '<path fill-rule="evenodd" d="M6 2h3v2h6V2h3v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2zM5 10v9h14v-9z"/><path d="m8.5 14 2.5 2.5 4.5-4.5" fill="none" stroke="currentColor" stroke-width="2.2"/>',
+  trophy: '<path d="M7 2h10v2h4v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13.5 15v3H17v3.5H7V18h3.5v-3A5 5 0 0 1 7.6 12 5 5 0 0 1 3 7V4h4z"/>',
+  lock: '<path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="4" y="10" width="16" height="12" rx="3"/>',
+  star: '<path d="m12 1.5 3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18l-6.5 3.6 1.3-7.3L1.5 9.2l7.3-1z"/>',
+  check: '<path d="m4.5 12.5 5 5 10-11" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+  video: '<path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm5.5 4v8l7-4z"/>',
+  screw: '<path d="M12 1.5c4.200 0 7 2 7 4.700V9H5V6.200c0-2.700 2.800-4.700 7-4.700zM8.500 10.500h7v2l-7 1.800zM8.500 15.700l7-1.800v2l-7 1.800zM8.800 19l6.400-1.700-.7 2.200L12 22.800z"/>',
+  tray: '<path fill-rule="evenodd" d="M3 9h18a1.500 1.500 0 0 1 1.500 1.700l-1.200 8.500A2 2 0 0 1 19.300 21H4.700a2 2 0 0 1-2-1.800L1.500 10.700A1.500 1.500 0 0 1 3 9zm8 2.500v2.300H8.700v2.400H11v2.300h2v-2.300h2.300v-2.400H13v-2.300z"/><path d="M8 2.500h8v4H8z"/>',
+  drill: '<path d="M2 4h12a3 3 0 0 1 3 3v1.500h2V10l4 .8v1.400l-4 .8v1h-2v.500h-5.500l1 5.500h1.500V23H4v-3h1.500L4.500 14H2z"/>',
+  crowbar: '<path d="M4 21 15.500 6.500" stroke="currentColor" stroke-width="3.600" stroke-linecap="round"/><path d="M14 7.500c1.500-4 5.500-5.500 8-3-1.500.3-3 1.300-3.600 3.500z" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/>',
+} as const
+export type IconName = keyof typeof ICONS
